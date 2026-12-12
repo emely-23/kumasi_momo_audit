@@ -1,1 +1,5 @@
-# kumasi_momo_audit
+# Kumasi Mobile Money Agency Audit
+
+Cleaned weekly transaction logs in Excel,removed duplicate entries, and a Pivot Table and Bar Chart to track commission revenue.
+Total Net Commission: GHS 42.00
+Top Network: MTN (GHS 37.00 /88% of total revenue)
